@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "metaball2d", "metaball2d\metaball2d.vcxproj", "{1F70BEE9-8142-42FA-ABE0-3578825A9FC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F70BEE9-8142-42FA-ABE0-3578825A9FC5}.Debug|x64.ActiveCfg = Debug|x64
+		{1F70BEE9-8142-42FA-ABE0-3578825A9FC5}.Debug|x64.Build.0 = Debug|x64
+		{1F70BEE9-8142-42FA-ABE0-3578825A9FC5}.Release|x64.ActiveCfg = Release|x64
+		{1F70BEE9-8142-42FA-ABE0-3578825A9FC5}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23FC0197-3828-4D9D-9420-6F83B8B7B145}
+	EndGlobalSection
+EndGlobal
